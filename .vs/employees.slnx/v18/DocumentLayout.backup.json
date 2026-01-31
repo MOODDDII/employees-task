@@ -1,0 +1,172 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\employees\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\data\\appdbcontext..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\data\\appdbcontext..cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\wwwroot\\js\\table.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\wwwroot\\js\\table.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|c:\\users\\user\\source\\repos\\employees\\employees\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B959C1-054A-3D50-398D-6E50B8AE3A50}|employees\\employees.csproj|solutionrelative:employees\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "employees\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "employees\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADUAAACAmJmZmdkhwEEAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T23:03:00.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "employees\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "employees\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T22:42:13.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "table.js",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\wwwroot\\js\\table.js",
+              "RelativeDocumentMoniker": "employees\\wwwroot\\js\\table.js",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\wwwroot\\js\\table.js",
+              "RelativeToolTip": "employees\\wwwroot\\js\\table.js",
+              "ViewState": "AgIAAHgAAAAAz8zMzMwnwH4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-01-30T22:33:43.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\Views\\Home\\index.cshtml",
+              "RelativeDocumentMoniker": "employees\\Views\\Home\\index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\Views\\Home\\index.cshtml",
+              "RelativeToolTip": "employees\\Views\\Home\\index.cshtml",
+              "ViewState": "AgIAAAcAAAAAZmZmZqYwwBoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-30T22:32:02.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\Program.cs",
+              "RelativeDocumentMoniker": "employees\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\Program.cs",
+              "RelativeToolTip": "employees\\Program.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAcAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:24:08.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\appsettings.json",
+              "RelativeDocumentMoniker": "employees\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\appsettings.json",
+              "RelativeToolTip": "employees\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-30T16:23:32.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "employees\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\Models\\Employee.cs",
+              "RelativeToolTip": "employees\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:18:42.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "employees\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "employees\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACoAAAAAmZmZmZkTwDUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:18:02.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext..cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\employees\\employees\\Data\\AppDbContext..cs",
+              "RelativeDocumentMoniker": "employees\\Data\\AppDbContext..cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\employees\\employees\\Data\\AppDbContext..cs",
+              "RelativeToolTip": "employees\\Data\\AppDbContext..cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:13:47.517Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

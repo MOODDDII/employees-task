@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - employees</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/main.css" />
+    <link rel="stylesheet" href="~/css/table.css" />
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark border-bottom">
+            <div class="container-fluid">
+                <span class="navbar-brand fw-bold">Lista pracowników</span>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <div class="ms-auto d-flex align-items-center gap-2">
+
+                        <div class="dropdown">
+                            <button class="btn btn-outline-light dropdown-toggle"
+                                    data-bs-toggle="dropdown">
+                                Filtry
+                            </button>
+
+                            <div class="dropdown-menu dropdown-menu-dark p-3" style="min-width:300px">
+                                <form id="filtersForm">
+
+                                    <div class="mb-2">
+                                        <label class="form-label">Stanowisko</label>
+                                        <select class="form-select" id="filterPosition">
+                                            <option value="">Wszystkie</option>
+                                            <option value="Frontend">Frontend</option>
+                                            <option value="Backend">Backend</option>
+                                            <option value="QA">QA</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="mb-2">
+                                        <label class="form-label">Lokalizacja</label>
+                                        <select class="form-select" id="filterLocation">
+                                            <option value="">Wszystkie</option>
+                                            <option value="Warszawa">Warszawa</option>
+                                            <option value="Kraków">Kraków</option>
+                                            <option value="Zdalnie">Zdalnie</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="mb-2">
+                                        <label class="form-label">Zarobki</label>
+                                        <div class="d-flex gap-2">
+                                            <input type="number" id="salaryMin" class="form-control" placeholder="Min" />
+                                            <input type="number" id="salaryMax" class="form-control" placeholder="Max" />
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between mt-4">
+                                        <button type="reset" class="btn btn-sm btn-outline-secondary">Reset</button>
+                                        <button type="button" id="applyFilters" class="btn btn-sm btn-primary">
+                                            Zastosuj
+                                        </button>
+                                    </div>
+
+                                </form>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#employeeModal">
+                            Dodaj pracownika
+                        </button>
+
+                        <button class="btn btn-success" id="exportCsvBtn">
+                            Eksport CSV
+                        </button>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container mt-4">
+        @RenderBody()
+    </div>
+
+    <footer class="fixed-bottom bg-dark text-light text-center p-2">
+        © Marian Bas
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    @RenderSection("Scripts", required: false)
+
+</body>
+</html>
